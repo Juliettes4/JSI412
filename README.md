@@ -15,6 +15,6 @@ Je herhaalt steeds de stappen van aan het rad draaien en de opdracht zeggen/uitv
 
 ## Code en demo
 - [Broncode](https://github.com/Juliettes4/JSI412)
-- [Open de demo]()??
+- [Open de demo](https://juliettes4.github.io/JSI412/)
 
 
