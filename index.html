@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>unfilterd — Doen, Durf of de Waarheid</title>
+    <title>Unfilterd</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- FontAwesome Icons -->
@@ -18,9 +18,9 @@
     <style>
         body {
             font-family: 'Nunito', sans-serif;
-            /* White background with organic, non-grouped scattered leaves (well-spaced, no overlaps) */
+            /* White background with organic, non-grouped scattered question marks (same positions, count & colors) */
             background-color: #ffffff;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Cdefs%3E%3Cg id='l'%3E%3Cpath d='M 0 0 C 14 -14, 14 -30, 0 -44 C -14 -30, -14 -14, 0 0 Z M 0 -2 L 0 -42'/%3E%3C/g%3E%3C/defs%3E%3Cg fill='%23059669' fill-opacity='0.13' stroke='%23047857' stroke-width='1.2' stroke-opacity='0.25'%3E%3Cuse href='%23l' transform='translate(75,65) rotate(20)'/%3E%3Cuse href='%23l' transform='translate(215,75) rotate(-50)'/%3E%3Cuse href='%23l' transform='translate(340,65) rotate(60)'/%3E%3Cuse href='%23l' transform='translate(145,140) rotate(-110)'/%3E%3Cuse href='%23l' transform='translate(275,155) rotate(15)'/%3E%3Cuse href='%23l' transform='translate(65,215) rotate(-35)'/%3E%3Cuse href='%23l' transform='translate(200,245) rotate(130)'/%3E%3Cuse href='%23l' transform='translate(335,255) rotate(-75)'/%3E%3Cuse href='%23l' transform='translate(110,340) rotate(80)'/%3E%3Cuse href='%23l' transform='translate(265,345) rotate(-15)'/%3E%3C/g%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Cdefs%3E%3Cg id='q'%3E%3Cpath d='M -10.5 -32.5 C -10.5 -39.5, -6 -43.5, 0 -43.5 C 6.8 -43.5, 11.5 -39, 11.5 -32.2 C 11.5 -25.5, 3.2 -23.5, 3.2 -17.5 L 3.2 -14.5 A 3.2 3.2 0 0 1 -3.2 -14.5 L -3.2 -18 C -3.2 -25.5, 5 -27.2, 5 -32.2 C 5 -35.3, 2.8 -37.3, 0 -37.3 C -2.6 -37.3, -4.5 -35.5, -4.5 -32.5 A 3 3 0 0 1 -10.5 -32.5 Z'/%3E%3Ccircle cx='0' cy='-4.2' r='3.4'/%3E%3C/g%3E%3C/defs%3E%3Cg fill='%23059669' fill-opacity='0.13' stroke='%23047857' stroke-width='1.2' stroke-opacity='0.25'%3E%3Cuse href='%23q' transform='translate(75,65) rotate(20)'/%3E%3Cuse href='%23q' transform='translate(215,75) rotate(-50)'/%3E%3Cuse href='%23q' transform='translate(340,65) rotate(60)'/%3E%3Cuse href='%23q' transform='translate(145,140) rotate(-110)'/%3E%3Cuse href='%23q' transform='translate(275,155) rotate(15)'/%3E%3Cuse href='%23q' transform='translate(65,215) rotate(-35)'/%3E%3Cuse href='%23q' transform='translate(200,245) rotate(130)'/%3E%3Cuse href='%23q' transform='translate(335,255) rotate(-75)'/%3E%3Cuse href='%23q' transform='translate(110,340) rotate(80)'/%3E%3Cuse href='%23q' transform='translate(265,345) rotate(-15)'/%3E%3C/g%3E%3C/svg%3E");
             background-attachment: fixed;
         }
 
@@ -165,15 +165,20 @@
             </div>
 
             <!-- Page Navigation Tabs & Tools -->
-            <div class="flex items-center justify-center gap-3 w-full md:w-auto">
+            <div class="flex items-center justify-center gap-2.5 sm:gap-3 w-full md:w-auto">
                 
                 <!-- Prominent Tab Switcher -->
                 <div class="flex items-center bg-slate-200/80 p-1.5 rounded-2xl border border-slate-300 shadow-inner w-full sm:w-auto">
-                    <button id="navGameTab" onclick="switchTab('game')" class="flex-1 sm:flex-none px-6 py-2.5 rounded-xl font-black text-sm flex justify-center items-center gap-2 bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-md shadow-emerald-500/20 transition-all">
+                    <button id="navPlayersTab" onclick="switchTab('players')" class="flex-1 sm:flex-none px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm flex justify-center items-center gap-1.5 sm:gap-2 text-slate-500 hover:text-emerald-800 hover:bg-slate-300/50 transition-all">
+                        <i class="fa-solid fa-users"></i>
+                        <span>Spelers</span>
+                        <span id="navPlayerCount" class="px-1.5 py-0.5 rounded-full bg-emerald-600/15 text-emerald-800 text-[10px] font-black">0</span>
+                    </button>
+                    <button id="navGameTab" onclick="switchTab('game')" class="flex-1 sm:flex-none px-3.5 sm:px-5 py-2.5 rounded-xl font-black text-xs sm:text-sm flex justify-center items-center gap-1.5 sm:gap-2 bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-md shadow-emerald-500/20 transition-all">
                         <i class="fa-solid fa-layer-group text-emerald-100"></i>
                         <span>Kaarten</span>
                     </button>
-                    <button id="navWheelTab" onclick="switchTab('wheel')" class="flex-1 sm:flex-none px-6 py-2.5 rounded-xl font-bold text-sm flex justify-center items-center gap-2 text-slate-500 hover:text-emerald-800 hover:bg-slate-300/50 transition-all">
+                    <button id="navWheelTab" onclick="switchTab('wheel')" class="flex-1 sm:flex-none px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm flex justify-center items-center gap-1.5 sm:gap-2 text-slate-500 hover:text-emerald-800 hover:bg-slate-300/50 transition-all">
                         <i class="fa-solid fa-dharmachakra"></i>
                         <span>Draaiwiel</span>
                     </button>
@@ -204,43 +209,38 @@
         <!-- ========================================== -->
         <div id="gameTab" class="w-full flex flex-col items-center gap-6">
             
-            <!-- Spelers Invoeren & Beheren Sectie -->
-            <div id="playerSection" class="w-full max-w-lg glass-panel p-4 rounded-2xl border border-emerald-200 shadow-lg shadow-emerald-900/5 flex flex-col gap-3">
-                <div class="flex justify-between items-center">
-                    <h3 class="text-sm font-black title-font text-emerald-950 flex items-center gap-2">
-                        <i class="fa-solid fa-users text-teal-600"></i> Spelers invullen
-                    </h3>
-                    <span id="activePlayerBadge" class="hidden text-xs bg-amber-100 text-amber-900 border border-amber-300 px-2.5 py-1 rounded-full font-bold flex items-center gap-1">
-                        <i class="fa-solid fa-crown text-amber-500"></i> Beurt: <span id="activePlayerName" class="font-extrabold">...</span>
+            <!-- Compacte Beurt-balk op de Kaartenpagina -->
+            <div id="gameTurnBar" class="w-full max-w-lg glass-panel px-4 py-3 rounded-2xl border border-emerald-200 shadow-md shadow-emerald-900/5 flex items-center justify-between gap-2">
+                <!-- Wanneer er nog geen spelers zijn ingevuld -->
+                <div id="gameNoPlayersBar" class="w-full flex items-center justify-between gap-2">
+                    <span class="text-xs font-bold text-emerald-900/80 flex items-center gap-2">
+                        <i class="fa-solid fa-users text-teal-600"></i>
+                        <span>Nog geen spelers toegevoegd</span>
                     </span>
-                </div>
-
-                <!-- Input box -->
-                <div class="flex gap-2">
-                    <input type="text" id="playerNameInput" placeholder="Typ naam van speler..." class="flex-1 px-3.5 py-2 rounded-xl bg-white border border-emerald-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 text-sm text-slate-800 placeholder-slate-400 shadow-inner">
-                    <button onclick="addPlayer()" class="px-4 py-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 font-bold text-sm text-white flex items-center gap-1.5 shadow-md shadow-emerald-600/20 active:scale-95 transition-transform">
-                        <i class="fa-solid fa-plus"></i>
-                        <span>Voeg toe</span>
+                    <button onclick="switchTab('players')" class="px-3 py-1.5 rounded-xl bg-emerald-100 hover:bg-emerald-200 text-emerald-900 font-extrabold text-xs flex items-center gap-1.5 transition-colors shrink-0">
+                        <i class="fa-solid fa-user-plus text-emerald-700"></i>
+                        <span>Namen invullen</span>
                     </button>
                 </div>
 
-                <!-- List of current players -->
-                <div id="playersList" class="flex flex-wrap gap-2 min-h-[42px] p-2 bg-emerald-50/60 rounded-xl border border-emerald-100 items-center">
-                    <p id="noPlayersText" class="text-xs text-emerald-800/70 m-auto font-semibold">
-                        Nog geen spelers toegevoegd. Vul hierboven de namen in!
-                    </p>
-                </div>
-
-                <!-- Turn control buttons -->
-                <div id="playerControls" class="hidden flex gap-2 pt-1 border-t border-emerald-100">
-                    <button onclick="pickRandomPlayer()" class="flex-1 py-2 rounded-xl bg-white hover:bg-amber-50 border border-amber-200 text-xs font-bold text-amber-900 flex items-center justify-center gap-1.5 shadow-sm">
-                        <i class="fa-solid fa-dice text-amber-500"></i>
-                        <span>Willekeurige speler</span>
-                    </button>
-                    <button onclick="nextPlayerTurn()" class="flex-1 py-2 rounded-xl bg-white hover:bg-emerald-50 border border-emerald-200 text-xs font-bold text-emerald-900 flex items-center justify-center gap-1.5 shadow-sm">
-                        <i class="fa-solid fa-forward text-teal-600"></i>
-                        <span>Volgende speler</span>
-                    </button>
+                <!-- Wanneer er spelers zijn ingevuld -->
+                <div id="gameWithPlayersBar" class="hidden w-full flex flex-wrap items-center justify-between gap-2">
+                    <span class="text-xs bg-amber-100 text-amber-900 border border-amber-300 px-3 py-1 rounded-full font-bold flex items-center gap-1.5">
+                        <i class="fa-solid fa-crown text-amber-500"></i> Beurt: <span id="gameActivePlayerName" class="font-extrabold">...</span>
+                    </span>
+                    <div class="flex items-center gap-1.5">
+                        <button onclick="pickRandomPlayer()" class="px-2.5 py-1.5 rounded-xl bg-white hover:bg-amber-50 border border-amber-200 text-xs font-bold text-amber-900 flex items-center gap-1 shadow-sm" title="Kies willekeurige speler">
+                            <i class="fa-solid fa-dice text-amber-500"></i>
+                            <span class="hidden sm:inline">Willekeurig</span>
+                        </button>
+                        <button onclick="nextPlayerTurn()" class="px-2.5 py-1.5 rounded-xl bg-white hover:bg-emerald-50 border border-emerald-200 text-xs font-bold text-emerald-900 flex items-center gap-1 shadow-sm" title="Volgende speler">
+                            <i class="fa-solid fa-forward text-teal-600"></i>
+                            <span>Volgende</span>
+                        </button>
+                        <button onclick="switchTab('players')" class="px-2.5 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-xs font-bold text-emerald-800 flex items-center gap-1" title="Spelers beheren">
+                            <i class="fa-solid fa-pen"></i>
+                        </button>
+                    </div>
                 </div>
             </div>
 
@@ -390,6 +390,73 @@
             </div>
         </div>
 
+        <!-- ========================================== -->
+        <!-- PAGINA 3: SPELERS INVOEREN (Players View)  -->
+        <!-- ========================================== -->
+        <div id="playersTab" class="w-full max-w-lg flex flex-col items-center gap-5 hidden">
+            <div id="playerSection" class="w-full glass-panel p-6 rounded-3xl border border-emerald-200 shadow-xl shadow-emerald-900/5 flex flex-col gap-4">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-emerald-100 pb-3">
+                    <div>
+                        <h2 class="text-2xl font-black title-font text-emerald-950 flex items-center gap-2">
+                            <i class="fa-solid fa-users text-teal-600"></i> Spelers invullen
+                        </h2>
+                        <p class="text-xs text-emerald-800/80 font-bold mt-0.5">
+                            Voeg alle spelers toe voor de kaarten én het draaiwiel!
+                        </p>
+                    </div>
+                    <span id="activePlayerBadge" class="hidden self-start sm:self-center text-xs bg-amber-100 text-amber-900 border border-amber-300 px-3 py-1 rounded-full font-bold flex items-center gap-1.5 shrink-0">
+                        <i class="fa-solid fa-crown text-amber-500"></i> Beurt: <span id="activePlayerName" class="font-extrabold">...</span>
+                    </span>
+                </div>
+
+                <!-- Input box -->
+                <div class="flex gap-2">
+                    <input type="text" id="playerNameInput" placeholder="Typ naam van speler..." class="flex-1 px-4 py-2.5 rounded-xl bg-white border border-emerald-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 text-sm text-slate-800 placeholder-slate-400 shadow-inner">
+                    <button onclick="addPlayer()" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 font-bold text-sm text-white flex items-center gap-1.5 shadow-md shadow-emerald-600/20 active:scale-95 transition-transform shrink-0">
+                        <i class="fa-solid fa-plus"></i>
+                        <span>Voeg toe</span>
+                    </button>
+                </div>
+
+                <!-- List of current players -->
+                <div class="flex flex-col gap-1.5">
+                    <div class="flex justify-between items-center px-1">
+                        <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-800/70">Deelnemers</span>
+                        <span class="text-[11px] font-semibold text-emerald-700/70">Klik op een naam om de beurt te geven</span>
+                    </div>
+                    <div id="playersList" class="flex flex-wrap gap-2 min-h-[84px] p-3 bg-emerald-50/70 rounded-2xl border border-emerald-200/80 items-center">
+                        <p id="noPlayersText" class="text-xs text-emerald-800/70 m-auto font-semibold text-center">
+                            Nog geen spelers toegevoegd. Vul hierboven de namen in!
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Turn control buttons -->
+                <div id="playerControls" class="hidden flex flex-col sm:flex-row gap-2 pt-2 border-t border-emerald-100">
+                    <button onclick="pickRandomPlayer()" class="flex-1 py-2.5 rounded-xl bg-white hover:bg-amber-50 border border-amber-200 text-xs font-bold text-amber-900 flex items-center justify-center gap-1.5 shadow-sm">
+                        <i class="fa-solid fa-dice text-amber-500"></i>
+                        <span>Willekeurige speler</span>
+                    </button>
+                    <button onclick="nextPlayerTurn()" class="flex-1 py-2.5 rounded-xl bg-white hover:bg-emerald-50 border border-emerald-200 text-xs font-bold text-emerald-900 flex items-center justify-center gap-1.5 shadow-sm">
+                        <i class="fa-solid fa-forward text-teal-600"></i>
+                        <span>Volgende speler</span>
+                    </button>
+                </div>
+
+                <!-- Direct door naar het spel knoppen -->
+                <div class="grid grid-cols-2 gap-2.5 pt-2 border-t border-emerald-100">
+                    <button onclick="switchTab('game')" class="py-3 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-extrabold text-xs sm:text-sm shadow-lg shadow-emerald-600/20 flex items-center justify-center gap-2 transition-all">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>Naar Kaarten</span>
+                    </button>
+                    <button onclick="switchTab('wheel')" class="py-3 rounded-2xl bg-gradient-to-r from-lime-600 to-emerald-600 hover:from-lime-500 hover:to-emerald-500 text-white font-extrabold text-xs sm:text-sm shadow-lg shadow-lime-600/20 flex items-center justify-center gap-2 transition-all">
+                        <i class="fa-solid fa-dharmachakra"></i>
+                        <span>Naar Draaiwiel</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
     </main>
 
     <!-- FOOTER -->
@@ -398,8 +465,8 @@
     </footer>
 
     <!-- MODAL 1: Eigen Vraag Toevoegen -->
-    <div id="addPromptModal" class="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-        <div class="glass-panel border border-emerald-300 bg-white w-full max-w-md rounded-3xl p-6 shadow-2xl relative flex flex-col gap-4">
+    <div id="addPromptModal" onclick="handleModalBackdropClick(event, 'addPromptModal')" class="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div class="glass-panel border border-emerald-300 bg-white w-full max-w-md rounded-3xl p-6 shadow-2xl relative flex flex-col gap-4" onclick="event.stopPropagation()">
             <div class="flex justify-between items-center border-b border-emerald-100 pb-3">
                 <h3 class="text-base font-black title-font text-emerald-950 flex items-center gap-2">
                     <i class="fa-solid fa-plus-circle text-lime-600"></i> Eigen Opdracht Toevoegen
@@ -432,8 +499,8 @@
     </div>
 
     <!-- MODAL 2: Wheel Result Modal -->
-    <div id="wheelResultModal" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-        <div class="glass-panel border-2 border-emerald-400 bg-white w-full max-w-sm rounded-3xl p-6 shadow-2xl relative flex flex-col items-center text-center gap-4 animate-bounce-short">
+    <div id="wheelResultModal" onclick="handleModalBackdropClick(event, 'wheelResultModal')" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div class="glass-panel border-2 border-emerald-400 bg-white w-full max-w-sm rounded-3xl p-6 shadow-2xl relative flex flex-col items-center text-center gap-4 animate-bounce-short" onclick="event.stopPropagation()">
             
             <!-- Sluitknop rechtsboven -->
             <button onclick="closeWheelResultModal()" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition-colors" title="Sluiten en in draaiwiel blijven">
@@ -461,8 +528,8 @@
     </div>
 
     <!-- MODAL 3: Gespeelde Vragen Geschiedenis Modal -->
-    <div id="historyModal" class="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-        <div class="glass-panel border border-emerald-300 bg-white w-full max-w-lg rounded-3xl p-6 shadow-2xl relative flex flex-col gap-4 max-h-[85vh]">
+    <div id="historyModal" onclick="handleModalBackdropClick(event, 'historyModal')" class="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div class="glass-panel border border-emerald-300 bg-white w-full max-w-lg rounded-3xl p-6 shadow-2xl relative flex flex-col gap-4 max-h-[85vh]" onclick="event.stopPropagation()">
             <div class="flex justify-between items-center border-b border-emerald-100 pb-3">
                 <div>
                     <h3 class="text-base font-black title-font text-emerald-950 flex items-center gap-2">
@@ -620,6 +687,13 @@
             ]
         };
 
+        // Veilige HTML-escaping voor spelersnamen
+        function escapeHTML(str) {
+            const div = document.createElement('div');
+            div.textContent = str;
+            return div.innerHTML;
+        }
+
         // Veilige opslag-helpers (voorkomt dat knoppen blokkeren als localStorage in de browser/preview is afgeschermd)
         function safeGetStorage(key) {
             try {
@@ -652,6 +726,15 @@
                 } catch (e) {
                     // Negeer eventuele animatiefouten
                 }
+            }
+        }
+
+        // Achtergrond click-handler voor modals
+        function handleModalBackdropClick(event, modalId) {
+            if (event.target.id === modalId) {
+                if (modalId === 'addPromptModal') toggleAddPromptModal();
+                if (modalId === 'wheelResultModal') closeWheelResultModal();
+                if (modalId === 'historyModal') toggleHistoryModal();
             }
         }
 
@@ -714,35 +797,38 @@
             currentTab = tab;
             const gameTab = document.getElementById('gameTab');
             const wheelTab = document.getElementById('wheelTab');
+            const playersTab = document.getElementById('playersTab');
             const navGameTab = document.getElementById('navGameTab');
             const navWheelTab = document.getElementById('navWheelTab');
+            const navPlayersTab = document.getElementById('navPlayersTab');
 
-            const activeClass = "flex-1 sm:flex-none px-6 py-2.5 rounded-xl font-black text-sm flex justify-center items-center gap-2 bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-md shadow-emerald-500/20 transition-all";
-            const inactiveClass = "flex-1 sm:flex-none px-6 py-2.5 rounded-xl font-bold text-sm flex justify-center items-center gap-2 text-slate-500 hover:text-emerald-800 hover:bg-slate-300/50 transition-all";
+            const activeClass = "flex-1 sm:flex-none px-3.5 sm:px-5 py-2.5 rounded-xl font-black text-xs sm:text-sm flex justify-center items-center gap-1.5 sm:gap-2 bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-md shadow-emerald-500/20 transition-all";
+            const inactiveClass = "flex-1 sm:flex-none px-3.5 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm flex justify-center items-center gap-1.5 sm:gap-2 text-slate-500 hover:text-emerald-800 hover:bg-slate-300/50 transition-all";
 
             const gameIcon = `<i class="fa-solid fa-layer-group ${tab === 'game' ? 'text-emerald-100' : ''}"></i>`;
             const wheelIcon = `<i class="fa-solid fa-dharmachakra ${tab === 'wheel' ? 'text-emerald-100 animate-spin-slow' : ''}"></i>`;
+            const playersIcon = `<i class="fa-solid fa-users ${tab === 'players' ? 'text-emerald-100' : ''}"></i>`;
+            const countBadgeClass = tab === 'players'
+                ? 'px-1.5 py-0.5 rounded-full bg-white/25 text-white text-[10px] font-black'
+                : 'px-1.5 py-0.5 rounded-full bg-emerald-600/15 text-emerald-800 text-[10px] font-black';
 
-            if (tab === 'game') {
-                gameTab.classList.remove('hidden');
-                wheelTab.classList.add('hidden');
-                
-                navGameTab.className = activeClass;
-                navGameTab.innerHTML = `${gameIcon} <span>Kaarten</span>`;
-                
-                navWheelTab.className = inactiveClass;
-                navWheelTab.innerHTML = `${wheelIcon} <span>Draaiwiel</span>`;
-            } else {
-                gameTab.classList.add('hidden');
-                wheelTab.classList.remove('hidden');
-                
-                navWheelTab.className = activeClass;
-                navWheelTab.innerHTML = `${wheelIcon} <span>Draaiwiel</span>`;
-                
-                navGameTab.className = inactiveClass;
-                navGameTab.innerHTML = `${gameIcon} <span>Kaarten</span>`;
-                
+            gameTab.classList.toggle('hidden', tab !== 'game');
+            wheelTab.classList.toggle('hidden', tab !== 'wheel');
+            playersTab.classList.toggle('hidden', tab !== 'players');
+
+            navGameTab.className = tab === 'game' ? activeClass : inactiveClass;
+            navGameTab.innerHTML = `${gameIcon} <span>Kaarten</span>`;
+
+            navWheelTab.className = tab === 'wheel' ? activeClass : inactiveClass;
+            navWheelTab.innerHTML = `${wheelIcon} <span>Draaiwiel</span>`;
+
+            navPlayersTab.className = tab === 'players' ? activeClass : inactiveClass;
+            navPlayersTab.innerHTML = `${playersIcon} <span>Spelers</span> <span id="navPlayerCount" class="${countBadgeClass}">${players.length}</span>`;
+
+            if (tab === 'wheel') {
                 drawWheel();
+            } else if (tab === 'players') {
+                setTimeout(() => document.getElementById('playerNameInput')?.focus(), 50);
             }
         }
 
@@ -902,7 +988,7 @@
                 const number = askedHistory.length - idx;
                 const catStyle = badgeStyles[item.category] || 'bg-slate-600 text-white';
                 const playerTag = item.player
-                    ? `<span class="text-[10px] font-extrabold text-amber-800 bg-amber-100 border border-amber-200 px-2 py-0.5 rounded-full"><i class="fa-solid fa-user text-[9px] mr-1"></i>${item.player}</span>`
+                    ? `<span class="text-[10px] font-extrabold text-amber-800 bg-amber-100 border border-amber-200 px-2 py-0.5 rounded-full"><i class="fa-solid fa-user text-[9px] mr-1"></i>${escapeHTML(item.player)}</span>`
                     : '';
 
                 return `
@@ -962,33 +1048,55 @@
 
         function updatePlayersUI() {
             const container = document.getElementById('playersList');
+            const navPlayerCount = document.getElementById('navPlayerCount');
+            const gameNoPlayersBar = document.getElementById('gameNoPlayersBar');
+            const gameWithPlayersBar = document.getElementById('gameWithPlayersBar');
+            const gameActivePlayerName = document.getElementById('gameActivePlayerName');
+
+            if (navPlayerCount) {
+                navPlayerCount.textContent = players.length;
+            }
 
             if (players.length === 0) {
-                container.innerHTML = `<p id="noPlayersText" class="text-xs text-emerald-800/70 m-auto font-semibold">Nog geen spelers toegevoegd. Vul hierboven de namen in!</p>`;
+                container.innerHTML = `<p id="noPlayersText" class="text-xs text-emerald-800/70 m-auto font-semibold text-center">Nog geen spelers toegevoegd. Vul hierboven de namen in!</p>`;
                 activePlayerBadge.classList.add('hidden');
                 playerControls.classList.add('hidden');
+                gameNoPlayersBar?.classList.remove('hidden');
+                gameWithPlayersBar?.classList.add('hidden');
                 currentPlayerIndex = -1;
                 return;
             }
 
             activePlayerBadge.classList.remove('hidden');
             playerControls.classList.remove('hidden');
+            gameNoPlayersBar?.classList.add('hidden');
+            gameWithPlayersBar?.classList.remove('hidden');
 
             if (currentPlayerIndex === -1 && players.length > 0) {
                 currentPlayerIndex = 0;
             }
 
             activePlayerName.textContent = players[currentPlayerIndex];
+            if (gameActivePlayerName) {
+                gameActivePlayerName.textContent = players[currentPlayerIndex];
+            }
 
             container.innerHTML = players.map((player, idx) => `
-                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full ${idx === currentPlayerIndex ? 'bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-black border border-emerald-300 shadow-sm' : 'bg-white border border-emerald-200 text-emerald-950 font-bold'} text-xs">
+                <span onclick="selectPlayer(${idx})" title="Geef ${escapeHTML(player)} de beurt" class="cursor-pointer inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full transition-all ${idx === currentPlayerIndex ? 'bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-black border border-emerald-300 shadow-sm' : 'bg-white hover:bg-emerald-100/70 border border-emerald-200 text-emerald-950 font-bold'} text-xs">
                     ${idx === currentPlayerIndex ? '<i class="fa-solid fa-crown text-amber-300 text-[10px]"></i>' : ''}
-                    ${player}
-                    <button onclick="removePlayer(${idx})" class="hover:text-red-500 ml-1 opacity-70 hover:opacity-100" title="Verwijder speler">
+                    ${escapeHTML(player)}
+                    <button onclick="event.stopPropagation(); removePlayer(${idx})" class="hover:text-red-500 ml-1 opacity-70 hover:opacity-100" title="Verwijder speler">
                         <i class="fa-solid fa-xmark"></i>
                     </button>
                 </span>
             `).join('');
+        }
+
+        function selectPlayer(index) {
+            if (index >= 0 && index < players.length) {
+                currentPlayerIndex = index;
+                updatePlayersUI();
+            }
         }
 
         function nextPlayerTurn() {
@@ -1048,6 +1156,7 @@
             }
         }
 
+        let toastTimeout;
         function showToast(message) {
             const toast = document.getElementById('toast');
             const toastMessage = document.getElementById('toastMessage');
@@ -1055,7 +1164,8 @@
             toastMessage.textContent = message;
             toast.classList.remove('opacity-0', 'translate-y-5', 'pointer-events-none');
 
-            setTimeout(() => {
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
                 toast.classList.add('opacity-0', 'translate-y-5', 'pointer-events-none');
             }, 2500);
         }
