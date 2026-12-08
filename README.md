@@ -14,7 +14,7 @@ Je speelt doen durf of de waarheid, je vult alle spelers hun naam in en draait a
 Je herhaalt steeds de stappen van aan het rad draaien en de opdracht zeggen/uitvoeren. Totdat je geen zin meer hebt :). 
 
 ## Code en demo
-- [Broncode](https://github.com/Juliettes4/JSI412)
-- [Open de demo](https://juliettes4.github.io/JSI412/)
+- [Repository](https://github.com/Juliettes4/JSI412)
+- [Demo Website](https://juliettes4.github.io/JSI412/)
 
 
