@@ -7,7 +7,7 @@
 ### Spin the wheel. Face the challenge. Have fun.
 
 
-Het interactieve Doen, Durven of de Waarheid-spel
+Het Doen, Durven of de Waarheid-spel
 voor een gezellige avond met vrienden.
 
 
@@ -39,20 +39,18 @@ voor een gezellige avond met vrienden.
 ##  Over het project
 
 
-Unfilterd is een online doen durf of de waarheid spel.
+Unfilterd is een online gezelschapsspel over
+Doen, Durven of de Waarheid.
 
 
 Het spel is bedoeld voor vriendengroepen die tijdens
-het afspreken op een leuke manier
-tijd met elkaar willen doorbrengen.
+het afspreken op een leuke tijd met elkaar willen doorbrengen.
 
 
 Met behulp van een draairad wordt bepaald
 welke speler aan de beurt is. De speler kiest
 vervolgens zelf een categorie of laat het rad bepalen
-welke uitdaging de speler krijgt.
-
-
+welke uitdaging de speler moet doen.
 
 
 ### Klantwens
@@ -65,7 +63,8 @@ kan spelen tijdens het afspreken.
 
 De spelers hoeven niet voortdurend zelf te bedenken
 wie aan de beurt is of welke opdracht ze moeten
-uitvoeren. Unfilterd heeft deze keuze klaar staan!
+uitvoeren. Unfilterd heeft alle functies klaar staan.
+
 
 ---
 
@@ -135,6 +134,11 @@ Unfilterd verwerkt de invoer van spelers en bepaalt
 welke speler en categorie aan bod komen.
 
 
+### Spelverloop
+
+
+
+
     A[Spelers invoeren] --> B[Draai aan het spelersrad]
     B --> C[Speler geselecteerd]
     C --> D{Zelf kiezen of rad draaien?}
@@ -201,8 +205,8 @@ De daadwerkelijke testresultaten, verbeteringen
 en hertests worden vastgelegd in de hoofdissues E en I.
 
 
--[E]  [Eerste tests](https://github.com/Juliettes4/JSI412/issues/14)
--[I]  [Verbetering en hertests](https://github.com/Juliettes4/JSI412/issues/15)
+- [Eerste tests](https://github.com/Juliettes4/JSI412/issues/14)
+- [Verbetering en hertests](https://github.com/Juliettes4/JSI412/issues/15)
 
 
 ---
@@ -214,7 +218,8 @@ en hertests worden vastgelegd in de hoofdissues E en I.
 ##  Klantwaarde
 
 
-Unfilterd zorgt dat vriendengroepen een overzichtelijke manier om samen een gezelschapsspel te spelen.
+Unfilterd biedt vriendengroepen een toegankelijke
+manier om samen een gezelschapsspel te spelen.
 
 
 ### Voordelen voor de klant
@@ -319,5 +324,3 @@ in de bijbehorende GitHub-issues.
 
 
 </div>
-
-
