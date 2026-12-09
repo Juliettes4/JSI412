@@ -1,22 +1,10 @@
-Je hebt 1 nieuw bericht
-
-Spring naar content
-Mail van Stichting Fioretti Teylingen gebruiken met schermlezers
-1 van 13
-(geen onderwerp)
-Inbox
-
-Lucas Slingerland
-12:55 (19 minuten geleden)
-aan mij
 
 <div align="center">
-
 # 🎡 Unfilterd
 
 ### Spin the wheel. Face the challenge. Have fun.
 
-Het interactieve Doen, Durven of de Waarheid-spel
+Het  Doen, Durven of de Waarheid-spel
 voor een gezellige avond met vrienden.
 
 ![Web Game](https://img.shields.io/badge/Web_Game-8B5CF6?style=for-the-badge&logo=gamejolt&logoColor=white)
@@ -57,13 +45,13 @@ Het project is ontwikkeld voor het vak Informatica
 
 ### Klantwens
 
-De klant wil een leuke en gebruiksvriendelijke website
+De klant wil een leuke en overzichtelijke website
 waarmee een groep vrienden Doen, Durven of de Waarheid
 kan spelen tijdens het afspreken.
 
 De spelers hoeven niet voortdurend zelf te bedenken
 wie aan de beurt is of welke opdracht ze moeten
-uitvoeren. Het digitale spel ondersteunt deze keuzes.
+uitvoeren. Unfilterd heeft deze opties klaar staan!
 
 ---
 
@@ -117,10 +105,7 @@ diegene zich daar niet prettig bij voelt.
 Unfilterd verwerkt de invoer van spelers en bepaalt
 welke speler en categorie aan bod komen.
 
-### Spelverloop
 
-```mermaid
-flowchart TD
     A[Spelers invoeren] --> B[Draai aan het spelersrad]
     B --> C[Speler geselecteerd]
     C --> D{Zelf kiezen of rad draaien?}
@@ -263,7 +248,7 @@ in de bijbehorende GitHub-issues.
 
 [🎮 Start het spel](https://juliettes4.github.io/JSI412/)
 
-Ontwikkeld voor Informatica | SE 2
+
 
 </div>
 
