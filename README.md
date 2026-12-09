@@ -4,7 +4,7 @@
 
 ### Spin the wheel. Face the challenge. Have fun.
 
-Het interactieve Doen, Durven of de Waarheid-spel
+Het Doen, Durven of de Waarheid-spel
 voor een gezellige avond met vrienden.
 
 ![Web Game](https://img.shields.io/badge/Web_Game-8B5CF6?style=for-the-badge&logo=gamejolt&logoColor=white)
@@ -28,30 +28,26 @@ voor een gezellige avond met vrienden.
 
 ## 📖 Over het project
 
-Unfilterd is een interactief online gezelschapsspel
-gebaseerd op Doen, Durven of de Waarheid.
+Unfilterd is een leuk doen durf of de waarheid spel!
 
 Het spel is bedoeld voor vriendengroepen die tijdens
-het afspreken op een leuke en interactieve manier
+het afspreken op een leuke en overzichtelijke manier
 tijd met elkaar willen doorbrengen.
 
-Met behulp van een digitaal draairad wordt bepaald
+Met behulp van een draairad wordt bepaald
 welke speler aan de beurt is. De speler kiest
 vervolgens zelf een categorie of laat het rad bepalen
-welke uitdaging aan bod komt.
-
-Het project is ontwikkeld voor het vak Informatica
-(SE 2).
+welke uitdaging de speler moet doen.
 
 ### Klantwens
 
-De klant wil een leuke en gebruiksvriendelijke website
+De klant wil een leuke en overzichtelijke website
 waarmee een groep vrienden Doen, Durven of de Waarheid
 kan spelen tijdens het afspreken.
 
 De spelers hoeven niet voortdurend zelf te bedenken
 wie aan de beurt is of welke opdracht ze moeten
-uitvoeren. Het digitale spel ondersteunt deze keuzes.
+uitvoeren. Unfilterd heeft deze opties klaar staan!
 
 ---
 
