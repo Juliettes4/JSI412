@@ -1,18 +1,24 @@
-div align="center">
+<div align="center">
 
-# 🎡 Unfilterd
+
+#  Unfilterd
+
 
 ### Spin the wheel. Face the challenge. Have fun.
 
+
 Het interactieve Doen, Durven of de Waarheid-spel
 voor een gezellige avond met vrienden.
+
 
 ![Web Game](https://img.shields.io/badge/Web_Game-8B5CF6?style=for-the-badge&logo=gamejolt&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white)
 ![Multiplayer](https://img.shields.io/badge/Multiplayer-EC4899?style=for-the-badge)
 ![SE 2](https://img.shields.io/badge/Informatica-SE_2-6366F1?style=for-the-badge)
 
-### [🎮 Speel Unfilterd](https://juliettes4.github.io/JSI412/)
+
+### [ Speel Unfilterd](https://juliettes4.github.io/JSI412/)
+
 
 [Over het project](#over-het-project) •
 [Functionaliteiten](#functionaliteiten) •
@@ -20,70 +26,87 @@ voor een gezellige avond met vrienden.
 [Technische werking](#technische-werking) •
 [Projectdocumentatie](#projectdocumentatie)
 
+
 </div>
 
+
 ---
+
 
 <a name="over-het-project"></a>
 
-## 📖 Over het project
 
-Unfilterd is een interactief online gezelschapsspel
-gebaseerd op Doen, Durven of de Waarheid.
+##  Over het project
+
+
+Unfilterd is een online doen durf of de waarheid spel.
+
 
 Het spel is bedoeld voor vriendengroepen die tijdens
-het afspreken op een leuke en interactieve manier
+het afspreken op een leuke manier
 tijd met elkaar willen doorbrengen.
 
-Met behulp van een digitaal draairad wordt bepaald
+
+Met behulp van een draairad wordt bepaald
 welke speler aan de beurt is. De speler kiest
 vervolgens zelf een categorie of laat het rad bepalen
-welke uitdaging aan bod komt.
+welke uitdaging de speler krijgt.
 
-Het project is ontwikkeld voor het vak Informatica
-(SE 2).
+
+
 
 ### Klantwens
 
-De klant wil een leuke en gebruiksvriendelijke website
+
+De klant wil een leuke en overzichtelijke website
 waarmee een groep vrienden Doen, Durven of de Waarheid
 kan spelen tijdens het afspreken.
 
+
 De spelers hoeven niet voortdurend zelf te bedenken
 wie aan de beurt is of welke opdracht ze moeten
-uitvoeren. Het digitale spel ondersteunt deze keuzes.
-
+uitvoeren. Unfilterd heeft deze keuze klaar staan!
 ---
+
 
 <a name="functionaliteiten"></a>
 
-## ✨ Functionaliteiten
+
+##  Functionaliteiten
+
 
 | Functie | Beschrijving |
 | --- | --- |
-| 👥 Spelers toevoegen | Voer de namen van alle deelnemers in. |
-| 🎡 Spelersrad | Bepaal welke speler aan de beurt is. |
-| 🎯 Doen | Voer een opdracht uit. |
-| 🔥 Durven | Ga een uitdaging aan. |
-| 💬 Waarheid | Beantwoord een vraag. |
-| 🎲 Willekeurige keuze | Laat het rad een categorie bepalen. |
-| 🕹️ Eigen keuze | Kies zelf een categorie. |
-| 🔄 Volgende ronde | Draai opnieuw aan het rad en speel verder. |
+|  Spelers toevoegen | Voer de namen van alle deelnemers in. |
+|  Spelersrad | Bepaal welke speler aan de beurt is. |
+|  Doen | Voer een opdracht uit. |
+|  Durven | Ga een uitdaging aan. |
+|  Waarheid | Beantwoord een vraag. |
+|  Willekeurige keuze | Laat het rad een categorie bepalen. |
+|  Eigen keuze | Kies zelf een categorie. |
+|  Volgende ronde | Draai opnieuw aan het rad en speel verder. |
+
 
 ---
 
+
 <a name="gebruiksaanwijzing"></a>
 
-## 🚀 Gebruiksaanwijzing
+
+##  Gebruiksaanwijzing
+
 
 ### Een spel starten
+
 
 1. Open de website via de demolink.
 2. Vul de namen van alle spelers in.
 3. Draai aan het spelersrad.
 4. Bekijk welke speler aan de beurt is.
 
+
 ### Een opdracht uitvoeren
+
 
 1. De geselecteerde speler kiest zelf een categorie
    of laat het rad een categorie bepalen.
@@ -92,20 +115,27 @@ uitvoeren. Het digitale spel ondersteunt deze keuzes.
 4. Draai opnieuw aan het spelersrad.
 5. Herhaal deze stappen om verder te spelen.
 
+
 Jullie bepalen zelf hoelang jullie doorspelen.
 Iedere speler mag een opdracht weigeren wanneer
 diegene zich daar niet prettig bij voelt.
 
+
 ---
+
 
 <a name="technische-werking"></a>
 
-## ⚙️ Technische werking
+
+##  Technische werking
+
 
 Unfilterd verwerkt de invoer van spelers en bepaalt
 welke speler en categorie aan bod komen.
 
+
 ### Spelverloop
+
 
 ```mermaid
 flowchart TD
@@ -120,7 +150,9 @@ flowchart TD
     H --> B
 ```
 
+
 ### Invoer, verwerking en uitvoer
+
 
 | Onderdeel | Beschrijving |
 | --- | --- |
@@ -131,7 +163,9 @@ flowchart TD
 | Uitvoer | De geselecteerde speler en bijbehorende vraag of opdracht. |
 | Toestand | De huidige speler en categorie kunnen iedere ronde veranderen. |
 
+
 ### Hosting en broncode
+
 
 | Onderdeel | Functie |
 | --- | --- |
@@ -139,16 +173,22 @@ flowchart TD
 | GitHub Pages | Publiceren van de website. |
 | Webbrowser | Openen en spelen van het spel. |
 
+
 ---
+
 
 <a name="testen-en-verbeteren"></a>
 
-## 🧪 Testen en verbeteren
+
+##  Testen en verbeteren
+
 
 Tijdens de ontwikkeling onderzoeken we of het spel
 naar verwachting werkt en gemakkelijk te gebruiken is.
 
+
 ### Testscenario's
+
 
 | Test | Verwachte uitkomst |
 | --- | --- |
@@ -160,22 +200,29 @@ naar verwachting werkt en gemakkelijk te gebruiken is.
 | Nieuwe ronde starten | Het spel kan worden voortgezet. |
 | Lege spelersnaam invoeren | Ongeldige invoer wordt correct afgehandeld. |
 
+
 De daadwerkelijke testresultaten, verbeteringen
 en hertests worden vastgelegd in de hoofdissues E en I.
 
-- [Eerste tests](https://github.com/Juliettes4/JSI412/issues/14)
-- [Verbetering en hertests](https://github.com/Juliettes4/JSI412/issues/15)
+
+-[E]  [Eerste tests](https://github.com/Juliettes4/JSI412/issues/14)
+-[I]  [Verbetering en hertests](https://github.com/Juliettes4/JSI412/issues/15)
+
 
 ---
 
+
 <a name="klantwaarde"></a>
 
-## 💎 Klantwaarde
 
-Unfilterd biedt vriendengroepen een toegankelijke
-manier om samen een gezelschapsspel te spelen.
+##  Klantwaarde
+
+
+Unfilterd zorgt dat vriendengroepen een overzichtelijke manier om samen een gezelschapsspel te spelen.
+
 
 ### Voordelen voor de klant
+
 
 - Minder tijd kwijt aan het bedenken van opdrachten.
 - Een interactieve manier om spelers te selecteren.
@@ -183,10 +230,13 @@ manier om samen een gezelschapsspel te spelen.
 - Mogelijkheid om zelf te kiezen of het rad te gebruiken.
 - Het spel is rechtstreeks via een website bereikbaar.
 
+
 ### Mogelijk verdienmodel
+
 
 Een mogelijk verdienmodel is een gratis basisversie
 met betaalde uitbreidingen.
+
 
 | Onderdeel | Mogelijk aanbod |
 | --- | --- |
@@ -195,21 +245,28 @@ met betaalde uitbreidingen.
 | Thema's | Speciale opdrachten voor verschillende gelegenheden. |
 | Personalisatie | Extra mogelijkheden om het spel aan te passen. |
 
+
 De aanname is dat regelmatige spelers mogelijk bereid
 zijn te betalen voor meer afwisseling en extra
 opdrachten.
 
+
 Dit is een voorstel voor een toekomstig verdienmodel
 en geen beschrijving van bestaande betaalfuncties.
 
+
 ---
+
 
 <a name="projectdocumentatie"></a>
 
-## 📋 Projectdocumentatie
+
+##  Projectdocumentatie
+
 
 De ontwikkeling, ontwerpkeuzes, tests en samenwerking
 zijn vastgelegd in de vier hoofdissues van SE 2.
+
 
 | Fase | Documentatie |
 | --- | --- |
@@ -218,11 +275,15 @@ zijn vastgelegd in de vier hoofdissues van SE 2.
 | I | [Verbetering en hertests](https://github.com/Juliettes4/JSI412/issues/15) |
 | M | [Uitleg en samenwerking](https://github.com/Juliettes4/JSI412/issues/16) |
 
+
 ---
 
-## 👥 Samenwerking
+
+##  Samenwerking
+
 
 Binnen het project werken we met vier rollen:
+
 
 | Rol | Verantwoordelijkheid |
 | --- | --- |
@@ -231,27 +292,34 @@ Binnen het project werken we met vier rollen:
 | Kwaliteit | Testen en controleren van de functionaliteiten. |
 | Marketing | Onderzoeken van de klantwens en klantwaarde. |
 
+
 De individuele bijdragen zijn terug te vinden
 in de bijbehorende GitHub-issues.
 
+
 ---
 
-## 🔗 Code en demo
+
+##  Code en demo
+
 
 - [GitHub-repository](https://github.com/Juliettes4/JSI412)
 - [Speel Unfilterd](https://juliettes4.github.io/JSI412/)
 
+
 ---
+
 
 <div align="center">
 
-# 🎡 Unfilterd
+
+#  Unfilterd
+
 
 **One spin. One challenge. Endless fun.**
 
-[🎮 Start het spel](https://juliettes4.github.io/JSI412/)
 
-Ontwikkeld voor Informatica | SE 2
+[ Start het spel](https://juliettes4.github.io/JSI412/)
+
 
 </div>
-
