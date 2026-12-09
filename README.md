@@ -66,6 +66,7 @@ kan spelen tijdens het afspreken.
 De spelers hoeven niet voortdurend zelf te bedenken
 wie aan de beurt is of welke opdracht ze moeten
 uitvoeren. Unfilterd heeft deze keuze klaar staan!
+
 ---
 
 
@@ -134,11 +135,6 @@ Unfilterd verwerkt de invoer van spelers en bepaalt
 welke speler en categorie aan bod komen.
 
 
-### Spelverloop
-
-
-```mermaid
-flowchart TD
     A[Spelers invoeren] --> B[Draai aan het spelersrad]
     B --> C[Speler geselecteerd]
     C --> D{Zelf kiezen of rad draaien?}
@@ -323,3 +319,5 @@ in de bijbehorende GitHub-issues.
 
 
 </div>
+
+
