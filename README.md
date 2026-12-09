@@ -105,20 +105,6 @@ diegene zich daar niet prettig bij voelt.
 Unfilterd verwerkt de invoer van spelers en bepaalt
 welke speler en categorie aan bod komen.
 
-### Spelverloop
-
-```mermaid
-flowchart TD
-    A[Spelers invoeren] --> B[Draai aan het spelersrad]
-    B --> C[Speler geselecteerd]
-    C --> D{Zelf kiezen of rad draaien?}
-    D -->|Zelf kiezen| E[Categorie kiezen]
-    D -->|Rad draaien| F[Categorie laten bepalen]
-    E --> G[Vraag of opdracht]
-    F --> G
-    G --> H[Vraag beantwoorden of opdracht uitvoeren]
-    H --> B
-```
 
 ### Invoer, verwerking en uitvoer
 
