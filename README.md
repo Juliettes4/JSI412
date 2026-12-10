@@ -222,7 +222,6 @@ in de bijbehorende GitHub-issues.
 
 - [GitHub-repository](https://github.com/Juliettes4/JSI412)
 - [Speel Unfilterd](https://script.google.com/a/macros/fiorettileerling.nl/s/AKfycbxndiHU_llyg5lClf7VbrEFfTt2kvIzUX3vKRLjU2SsTC9Ej5CpmSdbvHbsoBB4LM370w/exec)
-
 ---
 
 <div align="center">
