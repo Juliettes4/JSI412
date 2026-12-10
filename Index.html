@@ -483,7 +483,7 @@
                         <i class="fa-solid fa-clock-rotate-left text-teal-600"></i> Gespeelde Vragen
                     </h3>
                     <p id="historyStatsText" class="text-xs font-bold text-emerald-700/80 mt-0.5">
-                        0 van de 90 vragen gevraagd
+                        0 vragen gesteld
                     </p>
                 </div>
                 <button onclick="toggleHistoryModal()" class="w-8 h-8 rounded-full bg-emerald-50 hover:bg-emerald-100 text-emerald-900 flex items-center justify-center">
@@ -494,15 +494,15 @@
             <div class="grid grid-cols-3 gap-2 text-center">
                 <div class="p-2 rounded-xl bg-emerald-50 border border-emerald-200">
                     <span class="block text-[10px] font-black uppercase text-emerald-700">Waarheid</span>
-                    <span id="countWaarheid" class="text-sm font-black text-emerald-950">0 / 30</span>
+                    <span id="countWaarheid" class="text-sm font-black text-emerald-950">0 / 0</span>
                 </div>
                 <div class="p-2 rounded-xl bg-lime-50 border border-lime-200">
                     <span class="block text-[10px] font-black uppercase text-lime-700">Doen</span>
-                    <span id="countDoen" class="text-sm font-black text-lime-950">0 / 30</span>
+                    <span id="countDoen" class="text-sm font-black text-lime-950">0 / 0</span>
                 </div>
                 <div class="p-2 rounded-xl bg-teal-50 border border-teal-200">
                     <span class="block text-[10px] font-black uppercase text-teal-800">Durf</span>
-                    <span id="countDurf" class="text-sm font-black text-teal-950">0 / 30</span>
+                    <span id="countDurf" class="text-sm font-black text-teal-950">0 / 0</span>
                 </div>
             </div>
 
@@ -532,105 +532,6 @@
 
     <!-- JAVASCRIPT LOGIC -->
     <script>
-        const defaultPrompts = {
-            waarheid: [
-                "Wat is het domste dat je ooit hebt gedaan om indruk op iemand te maken?",
-                "Wat is de grootste leugen die je ooit tegen je ouders hebt verteld?",
-                "Wat is de raarste combinatie die je ooit hebt gegeten?",
-                "Wat is je raarste gewoonte die je hebt als je alleen bent?",
-                "Wat is de meest gênante afspeellijst of nummer waar je stiekem naar luistert?",
-                "Wat is het ergste kledingstuk dat je vroeger met trots hebt gedragen?",
-                "Als je nu €10.000 krijgt en het binnen 1 uur moet opmaken, wat koop je?",
-                "Wat is de gekste droom die je je nog kunt herinneren?",
-                "Wat is het kleinste ding waar je je echt mateloos aan kunt ergeren?",
-                "Heb je wel eens gedaan alsof je iemand niet zag om diegene niet te hoeven begroeten?",
-                "Wat is de slechtste smoes die je ooit hebt gebruikt om ergens onderuit te komen?",
-                "Welke celebrity vind jij stiekem heel leuk, maar durf je bijna niet toe te geven?",
-                "Wat is de grappigste blunder die je op school of werk hebt gemaakt?",
-                "Als je voor één dag een dier kon zijn, welk dier zou je zijn en waarom?",
-                "Wat is het meest kinderachtige dat je nog steeds regelmatig doet?",
-                "Wat is jouw geheime talent dat vrijwel niemand in deze kamer kent?",
-                "Wat is de grappigste verspreking die je ooit hebt gemaakt?",
-                "Wat is het stomste excuus dat je ooit hebt gebruikt om niet af te spreken?",
-                "Heb je ooit per ongeluk een berichtje naar de verkeerde persoon gestuurd? Wat stond erin?",
-                "Wat is de meest beschamende foto op je telefoon op dit moment?",
-                "Als je de rest van je leven nog maar één ding mocht eten, wat zou het zijn?",
-                "Wat is het vreemdste dat je ooit hebt gegoogeld?",
-                "Ben je wel eens ergens binnengelopen waar je absoluut niet mocht zijn?",
-                "Wat is het meest gênante moment uit je kindertijd dat je ouders je nog steeds herinneren?",
-                "Welke film of serie kijk je stiekem heel graag, maar schaam je je voor?",
-                "Heb je ooit iets kapot gemaakt en de schuld aan iemand anders (of een huisdier) gegeven?",
-                "Wat is je ergste gewoonte als je zenuwachtig bent?",
-                "Als je gedachten kon lezen, van wie in deze kamer zou je dat dan willen?",
-                "Wat is de langste tijd dat je je tanden niet hebt gepoetst?",
-                "Heb je wel eens in het openbaar tegen jezelf gepraat en iemand betrapte je?"
-            ],
-            doen: [
-                "Doe een imitatie van iemand in de kamer tot iemand raadt wie het is!",
-                "Praat komende 3 rondes met een nep accent naar keuze!",
-                "Bel iemand en als ze opnemen roep hard MEOW! (en hang direct op)",
-                "Beeld een bekende film uit zonder te praten tot de groep het raadt!",
-                "Laat de persoon links van je een gek kapsel bij jou maken voor de rest van het spel.",
-                "Doe 10 overdreven en trage squats terwijl je hardop telt met een piepstem.",
-                "Laat iemand uit de groep een kleine grappige tekening op je hand maken met pen.",
-                "Zing de eerste 4 regels van een bekend nummer als een operazanger.",
-                "Typ met je neus een berichtje in de groepsapp: 'Ik ben een banaan'.",
-                "Loop de kamer rond en doe alsof je een hele deftige koning of koningin bent.",
-                "Probeer een serieus gezicht te houden terwijl iedereen in de kamer jou 20 seconden probeert te laten lachen.",
-                "Doe de komende 2 rondes alsof je een robot bent die na elke zin 'BEEP BOOP' zegt.",
-                "Maak een hele gekke selfie met de persoon die het dichtst bij je zit.",
-                "Geef een enthousiaste speech van 30 seconden over waarom pizza het beste eten ooit is.",
-                "Doe alsof je op een onzichtbare gitaar speelt en geef een spetterende soloshow van 15 seconden.",
-                "Dans de Macarena zonder muziek voor 1 minuut.",
-                "Probeer 30 seconden lang te jongleren met 3 onzichtbare ballen.",
-                "Laat de groep een nieuw (tijdelijk) kapsel voor je bedenken met hun handen.",
-                "Zing het refrein van je favoriete liedje alsof je het heel koud hebt.",
-                "Kruip als een baby een rondje door de kamer.",
-                "Doe alsof je een stand-up comedian bent en vertel de slechtste grap die je kent.",
-                "Praat de komende 2 rondes alsof je een energiek nieuwsprogramma presenteert.",
-                "Trek een gek gezicht en laat de groep er een foto van maken.",
-                "Probeer de neus van de persoon naast je te tekenen (met pen en papier als dat er is).",
-                "Hinkel op één been door de hele kamer terwijl je het alfabet achterstevoren opzegt.",
-                "Geef een massage aan de lucht en maak er overdreven geluiden bij.",
-                "Verzin ter plekke een rap van 30 seconden over de persoon links van je.",
-                "Doe de moonwalk door de kamer (of doe een poging tot).",
-                "Speel luchtgitaar op het eerste liedje dat in je hoofd opkomt en zing heel hard mee.",
-                "Geef een high-five aan iedereen in de kamer, maar in slow-motion."
-            ],
-            durf: [
-                "Durf jij iemand uit de groep door je galerij te laten scrollen (30 seconden)?",
-                "Durf jij iemand uit de groep door je notities te laten scrollen?",
-                "Vraag iemand of ze weten welk jaartal het is (heel serieus vragen!).",
-                "Durf jij je nieuwste ontvangen tekstbericht hardop voor te lezen aan de groep?",
-                "Durf jij je telefoon af te staan aan de persoon rechts van je om één willekeurige emoji te sturen naar je meest recente chat?",
-                "Durf jij 1 minuut lang alle vragen van anderen alleen te beantwoorden met 'Ja absoluut'?",
-                "Durf jij de oudste foto op je telefoon te laten zien aan de hele groep?",
-                "Durf jij iemand uit de groep een overdreven groot compliment van 30 seconden te geven?",
-                "Durf jij de komende 3 rondes al je antwoorden op te rijmen?",
-                "Durf jij zonder je handen te gebruiken een glas water of drinken leeg te drinken?",
-                "Durf jij 30 seconden lang een denkbeeldige uil na te doen als iemand een vraag stelt?",
-                "Durf jij je laatste zoekgeschiedenis op je telefoon voor te lezen?",
-                "Durf jij een gekke bek te trekken en deze als je WhatsApp profielfoto in te stellen voor 1 uur?",
-                "Durf jij met je neus een berichtje te typen naar je beste vriend(in)?",
-                "Durf jij geblinddoekt te raden welk object uit de kamer je in je handen krijgt?",
-                "Durf jij de komende 5 minuten in kleermakerszit op de grond te zitten?",
-                "Durf jij een lepel met een willekeurige saus (ketchup, mayo) te proeven?",
-                "Durf jij de groep 30 seconden lang je telefoon te laten beheren in je openstaande apps?",
-                "Durf jij een gekke dans te doen alsof je op TikTok zit, terwijl iemand je filmt?",
-                "Durf jij een glas water leeg te drinken met een theelepeltje?",
-                "Durf jij je sokken binnenstebuiten te dragen voor de rest van het spel?",
-                "Durf jij de komende 2 rondes niet te knipperen zolang jij aan het woord bent?",
-                "Durf jij iemand uit de groep jouw outfit te laten bekritiseren alsof het een modeshow is?",
-                "Durf jij een onbekend nummer (of een random contact) te bellen en 'Gefeliciteerd!' te zingen?",
-                "Durf jij 1 minuut lang een accent te praten dat je absoluut niet kunt?",
-                "Durf jij 1 minuut lang niet te lachen, terwijl de rest van de groep gekke bekken naar je trekt?",
-                "Durf jij de rest van het spel met een stip op je neus te zitten (getekend met pen/stift)?",
-                "Durf jij je meest recente cijfers of werk-feedback hardop voor te lezen?",
-                "Durf jij de komende 5 minuten elke zin te eindigen met 'en dat is een feit'?",
-                "Durf jij te ruilen van trui of jas met de persoon rechts van je voor 2 rondes?"
-            ]
-        };
-
         function escapeHTML(str) {
             const div = document.createElement('div');
             div.textContent = str;
@@ -673,56 +574,46 @@
             }
         }
 
-        // Start met standaardvragen (en eventuele lokaal opgeslagen vragen)
-        let prompts = JSON.parse(JSON.stringify(defaultPrompts));
-        (function loadLocalSavedPrompts() {
-            const raw = safeGetStorage('dvd_prompts');
-            if (!raw) return;
-            try {
-                const parsed = JSON.parse(raw);
-                ['waarheid', 'doen', 'durf'].forEach(cat => {
-                    if (Array.isArray(parsed[cat])) {
-                        parsed[cat].forEach(item => {
-                            if (typeof item === 'string' && !prompts[cat].includes(item)) {
-                                prompts[cat].push(item);
+        // Ruim oude lokale test-opslag (zoals 'TESTTESTTEST') direct op
+        safeRemoveStorage('dvd_prompts');
+
+        // Kaartjes komen 100% uit de Google Sheet database
+        let prompts = {
+            waarheid: [],
+            doen: [],
+            durf: []
+        };
+        let isLoadingPrompts = true;
+
+        function loadKaartjesFromSheet() {
+            if (typeof google === 'undefined' || !google.script || !google.script.run) {
+                isLoadingPrompts = false;
+                return;
+            }
+
+            isLoadingPrompts = true;
+            google.script.run
+                .withSuccessHandler(function(kaartjes) {
+                    isLoadingPrompts = false;
+                    const sheetPrompts = { waarheid: [], doen: [], durf: [] };
+
+                    if (Array.isArray(kaartjes)) {
+                        kaartjes.forEach(item => {
+                            const cat = String(item.categorie || '').trim().toLowerCase();
+                            const tekst = String(item.vraag || '').trim();
+                            if (sheetPrompts[cat] && tekst && !sheetPrompts[cat].includes(tekst)) {
+                                sheetPrompts[cat].push(tekst);
                             }
                         });
                     }
-                });
-            } catch (e) {}
-        })();
 
-        // Haal kaartjes op uit Google Sheets via Apps Script
-        function loadKaartjesFromSheet() {
-            if (typeof google === 'undefined' || !google.script || !google.script.run) {
-                return; // Draait buiten Google Apps Script
-            }
-
-            google.script.run
-                .withSuccessHandler(function(kaartjes) {
-                    if (!Array.isArray(kaartjes) || kaartjes.length === 0) return;
-
-                    const sheetPrompts = { waarheid: [], doen: [], durf: [] };
-                    kaartjes.forEach(item => {
-                        const cat = String(item.categorie || '').trim().toLowerCase();
-                        const tekst = String(item.vraag || '').trim();
-                        if (sheetPrompts[cat] && tekst && !sheetPrompts[cat].includes(tekst)) {
-                            sheetPrompts[cat].push(tekst);
-                        }
-                    });
-
-                    // Vervang categorieën die gevuld zijn vanuit de database
-                    ['waarheid', 'doen', 'durf'].forEach(cat => {
-                        if (sheetPrompts[cat].length > 0) {
-                            prompts[cat] = sheetPrompts[cat];
-                        }
-                    });
-
-                    safeSetStorage('dvd_prompts', JSON.stringify(prompts));
+                    prompts = sheetPrompts;
                     updateHistoryUI();
                 })
                 .withFailureHandler(function(err) {
+                    isLoadingPrompts = false;
                     console.error('Fout bij laden uit database:', err);
+                    showToast('Kon vragen niet laden uit database.');
                 })
                 .getKaartjes();
         }
@@ -796,7 +687,14 @@
         }
 
         function selectCategory(category) {
-            if (!prompts[category] || prompts[category].length === 0) return;
+            if (!prompts[category] || prompts[category].length === 0) {
+                if (isLoadingPrompts) {
+                    showToast("Kaartjes worden nog geladen uit de database...");
+                } else {
+                    showToast(`Geen vragen gevonden voor ${category} in de database.`);
+                }
+                return;
+            }
             currentCategory = category;
             
             const categoryPrompts = prompts[category];
@@ -916,7 +814,9 @@
             const totalAvailable = prompts.waarheid.length + prompts.doen.length + prompts.durf.length;
             const statsText = document.getElementById('historyStatsText');
             if (statsText) {
-                statsText.textContent = `${askedHistory.length} vraag/vragen gesteld (${totalAvailable} beschikbaar)`;
+                statsText.textContent = isLoadingPrompts
+                    ? `${askedHistory.length} vraag/vragen gesteld (database laden...)`
+                    : `${askedHistory.length} vraag/vragen gesteld (${totalAvailable} in database)`;
             }
 
             const uniqueWaarheid = new Set(askedHistory.filter(i => i.category === 'waarheid').map(i => i.text)).size;
@@ -1081,7 +981,7 @@
             }
         }
 
-        // Eigen vraag opslaan in Google Sheets (en lokaal bijwerken)
+        // Eigen vraag opslaan in Google Sheets
         function saveCustomPrompt() {
             const cat = document.getElementById('customCategory').value;
             const textInput = document.getElementById('customText');
@@ -1094,48 +994,39 @@
                 return;
             }
 
-            // Als Google Apps Script actief is: opslaan in de Google Sheet
-            if (typeof google !== 'undefined' && google.script && google.script.run) {
-                saveBtn.disabled = true;
-                saveBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> <span>Opslaan...</span>`;
-
-                google.script.run
-                    .withSuccessHandler(function(result) {
-                        saveBtn.disabled = false;
-                        saveBtn.innerHTML = `<span>Opslaan</span>`;
-
-                        if (result && result.duplicate) {
-                            showToast(result.message || "Deze opdracht bestaat al!");
-                            return;
-                        }
-
-                        if (!prompts[cat].includes(text)) {
-                            prompts[cat].push(text);
-                        }
-                        safeSetStorage('dvd_prompts', JSON.stringify(prompts));
-                        textInput.value = '';
-                        toggleAddPromptModal();
-                        updateHistoryUI();
-                        showToast("Je opdracht is opgeslagen in de database! ⭐");
-                    })
-                    .withFailureHandler(function(error) {
-                        saveBtn.disabled = false;
-                        saveBtn.innerHTML = `<span>Opslaan</span>`;
-                        console.error("Fout bij opslaan in Sheet:", error);
-                        showToast("Opslaan mislukt: " + (error.message || "Controleer rechten van het script"));
-                    })
-                    .addKaartje(cat, text);
-            } else {
-                // Fallback voor lokaal testen buiten Google Apps Script
-                if (!prompts[cat].includes(text)) {
-                    prompts[cat].push(text);
-                }
-                safeSetStorage('dvd_prompts', JSON.stringify(prompts));
-                textInput.value = '';
-                toggleAddPromptModal();
-                updateHistoryUI();
-                showToast("Je eigen opdracht is lokaal toegevoegd! ⭐");
+            if (typeof google === 'undefined' || !google.script || !google.script.run) {
+                showToast("Opslaan werkt alleen via de live Google Web App.");
+                return;
             }
+
+            saveBtn.disabled = true;
+            saveBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> <span>Opslaan...</span>`;
+
+            google.script.run
+                .withSuccessHandler(function(result) {
+                    saveBtn.disabled = false;
+                    saveBtn.innerHTML = `<span>Opslaan</span>`;
+
+                    if (result && result.duplicate) {
+                        showToast(result.message || "Deze opdracht bestaat al!");
+                        return;
+                    }
+
+                    if (!prompts[cat].includes(text)) {
+                        prompts[cat].push(text);
+                    }
+                    textInput.value = '';
+                    toggleAddPromptModal();
+                    updateHistoryUI();
+                    showToast("Je opdracht is opgeslagen in de database! ⭐");
+                })
+                .withFailureHandler(function(error) {
+                    saveBtn.disabled = false;
+                    saveBtn.innerHTML = `<span>Opslaan</span>`;
+                    console.error("Fout bij opslaan in Sheet:", error);
+                    showToast("Opslaan mislukt: " + (error.message || "Controleer rechten van het script"));
+                })
+                .addKaartje(cat, text);
         }
 
         function sharePrompt() {
